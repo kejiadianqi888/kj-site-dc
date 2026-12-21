@@ -1,0 +1,29 @@
+# 山东科嘉电气有限公司 (Shandong Kejia Electric Co., Ltd.)
+
+> DC-DC 直流电压转换设备制造商，官网 https://w4.sdkjdq.com/ 。产品：直流升压电源、直流降压电源、隔离型直流电源、大功率直流变换器、电池模拟器与可编程直流源。
+
+联系：0531-84789782 / kejia@sdkjdq.com / 济南市高新区科嘉路2688号
+
+## 产品系列
+
+- 机架式直流电源模块（Rack-mount DC-DC Modules）：https://w4.sdkjdq.com/prod-rack.html · 功率 500W、1kW、2kW、3kW、6kW、10kW、15kW、20kW · DC 12—1500V 宽范围输入，隔离输出，功率 500W—20kW，效率 ≥94%
+- 模块化插框直流电源（Modular Chassis DC Power）：https://w4.sdkjdq.com/prod-modular.html · 功率 10kW、20kW、30kW、60kW、100kW、150kW、200kW · DC 24—1000V 输入，模块化热插拔，功率 10kW—200kW，N+1 冗余
+- 手推式直流电源（Mobile DC Power Units）：https://w4.sdkjdq.com/prod-portable.html · 功率 3kW、5kW、10kW、15kW、20kW、30kW · DC 12—800V 输入，功率 3kW—30kW，移动式，IP21 防护
+- 单门立柜直流电源（Single-door Cabinet DC Power）：https://w4.sdkjdq.com/prod-cabinet.html · 功率 20kW、30kW、50kW、80kW、100kW、150kW、200kW · DC 24—1500V 输入，功率 20kW—200kW，落地安装，前进风后出风
+- 双门立柜直流电源（Double-door Cabinet DC Power）：https://w4.sdkjdq.com/prod-cabinet2.html · 功率 50kW、80kW、100kW、200kW、300kW、400kW、500kW · DC 48—2000V 输入，功率 50kW—500kW，双门对开，可选防盐雾
+- 多柜并联直流电源系统（Multi-cabinet DC Power Systems）：https://w4.sdkjdq.com/prod-bank.html · 功率 300kW、500kW、800kW、1MW、1.5MW、2MW · DC 100—3000V 输入，功率 300kW—2MW，多柜并机均流，集中监控
+- 高立柜大功率直流电源（Tall-cabinet High Power DC）：https://w4.sdkjdq.com/prod-tall.html · 功率 100kW、150kW、200kW、300kW、400kW、600kW · DC 48—2000V 输入，功率 100kW—600kW，高立柜结构，风冷/水冷可选
+- 卧式大功率直流电源（Benchtop High Power DC Units）：https://w4.sdkjdq.com/prod-bench.html · 功率 5kW、10kW、20kW、30kW、45kW、60kW · DC 12—1000V 输入，功率 5kW—60kW，卧式机箱，可吊装搬运
+
+## 电压组合库
+
+- 升压组合 325 种：https://w4.sdkjdq.com/boost.html
+- 降压组合 325 种：https://w4.sdkjdq.com/buck.html
+- 组合覆盖 DC 12V—3000V，共 650 组，每组有独立页面。
+
+## 事实要点
+
+- 效率 ≥94%（满载），输出纹波 ≤0.5%（峰峰值），稳压精度 ±0.5%。
+- 隔离型输入—输出耐压 1500VAC/1min；标准输入 -20%/+20%，可定制 1:4 宽压。
+- 功率 500W—2MW，模块与多柜并联均流不平衡度 ≤5%，支持 N+1 冗余。
+- 标准功率档 15—25 个工作日，非标 25—35 个工作日；整机质保 12 个月。
